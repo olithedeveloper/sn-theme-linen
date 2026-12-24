@@ -1,11 +1,17 @@
 {
   "identifier": "custom.theme.0339518a8828ada773659a29",
-  "name": "Linen",
+  "name": "sn theme linen",
   "version": "1.0.0",
-  "description": "Linen theme for Standard Notes",
+  "description": "sn theme linen theme for Standard Notes",
   "content_type": "SN|Theme",
   "area": "themes",
   "main": "theme.css",
+  "dock_icon": {
+    "type": "circle",
+    "background_color": "#963b17",
+    "foreground_color": "#ffffff",
+    "border_color": "#dccfb7"
+  },
   "url": "https://olithedeveloper.github.io/sn-theme-linen/theme.css",
   "latest_url": "https://olithedeveloper.github.io/sn-theme-linen/ext.json",
   "download_url": "https://olithedeveloper.github.io/sn-theme-linen/theme.zip"

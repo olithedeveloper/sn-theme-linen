@@ -1,6 +1,6 @@
 :root {
   --sn-stylekit-theme-type: light;
-  --sn-stylekit-theme-name: linen;
+  --sn-stylekit-theme-name: sn-theme-linen;
   --sn-stylekit-background-color: #fffbef;
   --sn-stylekit-foreground-color: #352b22;
   --sn-stylekit-border-color: #dccfb7;
@@ -44,6 +44,6 @@
 
 #blocks-editor, #plain-editor, textarea#note-text-editor {
   font-family: var(--sn-stylekit-editor-font-family);
-  font-size: 16px;
-  line-height: 1.7;
+  font-size: 14px;
+  line-height: 1.65;
 }
