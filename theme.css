@@ -48,7 +48,7 @@
   line-height: 1.7;
 }
 
-#navigation .tag.selected {
-  box-shadow: inset 2px 0 0 #04f500;
+#notes-scrollable .content-list-item.selected {
+  border-inline-start-color: #04f500;
 }
 
