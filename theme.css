@@ -1,0 +1,49 @@
+:root {
+  --sn-stylekit-theme-type: light;
+  --sn-stylekit-theme-name: linen;
+  --sn-stylekit-background-color: #fffbef;
+  --sn-stylekit-foreground-color: #352b22;
+  --sn-stylekit-border-color: #dccfb7;
+  --sn-stylekit-shadow-color: #dccfb7;
+  --sn-stylekit-secondary-background-color: #f4ecd9;
+  --sn-stylekit-secondary-foreground-color: #352b22;
+  --sn-stylekit-secondary-border-color: #dccfb7;
+  --sn-stylekit-contrast-background-color: #e6d1bc;
+  --sn-stylekit-contrast-foreground-color: #352b22;
+  --sn-stylekit-contrast-border-color: #dccfb7;
+  --sn-stylekit-secondary-contrast-background-color: #e6d1bc;
+  --sn-stylekit-secondary-contrast-foreground-color: #352b22;
+  --sn-stylekit-secondary-contrast-border-color: #dccfb7;
+  --sn-stylekit-editor-background-color: #fffbef;
+  --sn-stylekit-editor-foreground-color: #504636;
+  --sn-stylekit-paragraph-text-color: #504636;
+  --sn-stylekit-editor-font-family: system-ui, sans-serif;
+  --sn-stylekit-general-border-radius: 5px;
+  --sn-stylekit-info-backdrop-color: #e6d1bc;
+  --sn-stylekit-input-border-color: #dccfb7;
+  --sn-stylekit-input-placeholder-color: #776e5f;
+  --sn-stylekit-scrollbar-thumb-color: #776e5f;
+  --sn-stylekit-passive-color-0: #776e5f;
+  --sn-stylekit-passive-color-1: #776e5f;
+  --sn-stylekit-passive-color-2: #963b17;
+  --sn-stylekit-passive-color-3: #dccfb7;
+  --sn-stylekit-passive-color-4: #e6d1bc;
+  --sn-stylekit-passive-color-5: #fffbef;
+  --sn-stylekit-neutral-color: #504636;
+  --sn-stylekit-neutral-contrast-color: #ffffff;
+  --sn-stylekit-info-color: #963b17;
+  --sn-stylekit-info-contrast-color: #ffffff;
+  --sn-stylekit-success-color: #15754e;
+  --sn-stylekit-success-contrast-color: #ffffff;
+  --sn-stylekit-warning-color: #995304;
+  --sn-stylekit-warning-contrast-color: #ffffff;
+  --sn-stylekit-danger-color: #b3263b;
+  --sn-stylekit-danger-contrast-color: #ffffff;
+  --navigation-item-selected-background-color: #e6d1bc;
+}
+
+#blocks-editor, #plain-editor, textarea#note-text-editor {
+  font-family: var(--sn-stylekit-editor-font-family);
+  font-size: 16px;
+  line-height: 1.7;
+}
