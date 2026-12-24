@@ -8,9 +8,9 @@
   "main": "theme.css",
   "dock_icon": {
     "type": "circle",
-    "background_color": "#963b17",
+    "background_color": "#141414",
     "foreground_color": "#ffffff",
-    "border_color": "#dccfb7"
+    "border_color": "#888c9b"
   },
   "url": "https://olithedeveloper.github.io/sn-theme-linen/theme.css",
   "latest_url": "https://olithedeveloper.github.io/sn-theme-linen/ext.json",
