@@ -52,3 +52,13 @@
   border-inline-start-color: #04f500;
 }
 
+:is(#navigation, #items-column) :is(button, a[href], [role="button"], [role="menuitem"], #notes-scrollable):focus-visible {
+  outline: 2px solid #04f500;
+  outline-offset: -2px;
+}
+
+[data-popover]:not([data-mobile-popover]) > .overflow-y-auto :is(button, a[href], [role="menuitem"]):focus-visible {
+  outline: 2px solid #04f500;
+  outline-offset: -2px;
+}
+
