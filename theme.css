@@ -47,3 +47,8 @@
   font-size: 16px;
   line-height: 1.7;
 }
+
+#navigation .tag.selected {
+  box-shadow: inset 2px 0 0 #04f500;
+}
+
